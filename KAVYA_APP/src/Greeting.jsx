@@ -3,7 +3,7 @@ import React from 'react'
 function Greeting() {
   return (
     <div>
-      <h1>Hello, World!</h1>
+      <h1>Greetings!</h1>
     </div>
   )
 }
